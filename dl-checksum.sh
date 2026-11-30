@@ -38,4 +38,4 @@ dl_ver() {
     dl $ver windows arm64 .exe
 }
 
-dl_ver ${1:-v1.30.0}
+dl_ver ${1:-v1.31.0}
